@@ -20,5 +20,5 @@ gem "the_local", github: "DYB-Development/the_local"
 gem "keystone_ui"
 
 group :development, :test do
-  gem "ixport", "~> 0.4"
+  gem "ixport", "~> 0.9"
 end
